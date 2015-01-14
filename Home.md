@@ -1,1 +1,1 @@
-Welcome to the helpstack wiki!
+Welcome to the HelpStack wiki!
