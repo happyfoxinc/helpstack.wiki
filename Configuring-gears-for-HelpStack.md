@@ -1,4 +1,4 @@
-### Configuring Help Stack gears
+### Configuring HelpStack gears
 
 #### 1. HappyFox Gear
 
