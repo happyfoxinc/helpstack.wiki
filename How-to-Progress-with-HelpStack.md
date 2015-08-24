@@ -30,7 +30,7 @@ HelpStack can be integrated with quite a few helpdesk solutions. So, go ahead an
 
 For example, if you decide to use HappyFox as your helpdesk solution, you should choose the HappyFox Gear and integrate HelpStack with it by providing your HappyFox account’s credentials.
 
-HappyFox provides you the ability to prioritize incoming tickets, assign them to your customer support representatives, maintain FAQ articles remotely in a Knowledge Base, gather Analytics data, generate reports and much more. For a tour of features provided by HappyFox, visit this link: [https:// www.happyfox.com/ticket-support-system/](https:// www.happyfox.com/ticket-support-system/)
+HappyFox provides you the ability to prioritize incoming tickets, assign them to your customer support representatives, maintain FAQ articles remotely in a Knowledge Base, gather Analytics data, generate reports and much more. For a tour of features provided by HappyFox, visit this link: [https:// www.happyfox.com/ticket-support-system/](https://www.happyfox.com/ticket-support-system/)
 
 
 ### Problem 3 - Customisation:						
